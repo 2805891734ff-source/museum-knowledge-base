@@ -23,5 +23,18 @@
 - 建议在 `04_artifacts` 中使用统一的文物档案模板
 - 本知识库以长期积累为目标，而非短期考研笔记
 
+## 快速导航
+
+- 文物档案模板：[04_artifacts/artifact-record-template.md](./04_artifacts/artifact-record-template.md)
+- 青铜器档案示例：[莲鹤方壶](./04_artifacts/01_bronze/lianhe-fanghu.md)、[后母戊鼎](./04_artifacts/01_bronze/houmuwu-ding.md)、[四羊方尊](./04_artifacts/01_bronze/siyang-fangzun.md)
+- 专题资料：[文物学笔记](./02_cultural_relics/文物学笔记.md)、[首批禁止出国展览文物](./04_artifacts/首批禁止出国展览文物.md)
+- 贡献与填写规范：[CONTRIBUTING.md](./CONTRIBUTING.md)
+
+## 约定
+
+- 目录以「两位序号_英文主题」命名，文件以中文主题或文物名命名
+- 统一使用 UTF-8 编码与 Markdown 格式
+- 事实性描述尽量标注出处，不确定处标注「待考」或「以藏品说明为准」
+
 ---
 *持续建设中...*
